@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unit Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>Unit Converter</h1>
+      <p class="sub">Length, mass, temperature, speed and data — instantly, offline.</p>
+    </header>
+
+    <nav class="tabs" id="tabs" role="tablist"></nav>
+
+    <section class="row">
+      <div class="field">
+        <label for="fromValue">From</label>
+        <input id="fromValue" type="number" step="any" value="1" inputmode="decimal">
+        <select id="fromUnit" aria-label="From unit"></select>
+      </div>
+
+      <button id="swap" class="swap" title="Swap units" aria-label="Swap units">⇄</button>
+
+      <div class="field">
+        <label for="toValue">To</label>
+        <input id="toValue" type="number" step="any" inputmode="decimal">
+        <select id="toUnit" aria-label="To unit"></select>
+      </div>
+    </section>
+
+    <p id="formula" class="formula" aria-live="polite"></p>
+
+    <section>
+      <h2>All units</h2>
+      <ul id="table" class="table"></ul>
+    </section>
+
+    <footer>
+      <button id="copy" class="ghost">Copy result</button>
+      <span id="toast" class="toast"></span>
+    </footer>
+  </main>
+
+  <script src="converter.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
